@@ -554,6 +554,6 @@
   "weightCssImport": "ab-nextjs-icons/ab-icons/weight.css",
   "classBase": "abicon",
   "classPattern": ".abicon.abicon-<name> (+ optional .abicon-filled, .abicon-w100\u2026w700)",
-  "description": "AbIcons Material snake_case names (original AbIcons geometry, plus the credited glyphs in NOTICE.md)",
+  "description": "AbIcons Material snake_case names (original AbIcons geometry)",
   "packageDir": "ab-icons"
 }

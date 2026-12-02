@@ -62,9 +62,7 @@
  *    <span class="abicon abicon-w300 abicon-home"></span> (mask API, pre-rendered weights)
  *
  * Names match Material Icons/Symbols snake_case for drop-in rename from Google Material.
- * Path geometry is original AbIcons — not Google Material path data — except the glyphs credited in NOTICE.md
- * (`github`, `history`, `wifi_off`). Those are solid shapes, so the `weight` option above leaves them unchanged:
- * use the pre-rendered weights/<w>/ files or the `.abicon-w<w>` mask classes for them.
+ * Path geometry is original AbIcons — not Google Material path data.
  */
 
 export {

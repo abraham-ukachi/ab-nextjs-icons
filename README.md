@@ -96,7 +96,7 @@ A list of all the supported **icons** and their current status:
 >
 > \* Ant Design Icons ships **full** filled + outlined catalogs from `@ant-design/icons-svg` (`ant-design-icons/outlined|filled`, `index.css` + `catalog.css`). TwoTone omitted.
 >
-> AbIcons (Material) uses Material snake_case names (`home`, `arrow_back`, …) with **original AbIcons geometry** (not Google Material path data), except the glyphs credited in [`ab-icons/NOTICE.md`](./ab-icons/NOTICE.md). See [`ab-icons/README.md`](./ab-icons/README.md).
+> AbIcons (Material) uses Material snake_case names (`home`, `arrow_back`, …) with **original AbIcons geometry** (not Google Material path data). See [`ab-icons/README.md`](./ab-icons/README.md).
 
 
 

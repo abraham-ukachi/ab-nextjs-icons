@@ -39,7 +39,7 @@
 /**
  * AbIcons — browser-safe static SVG map (Material snake_case names).
  * Generated at package build/generate time; NO node:fs at runtime.
- * Geometry is original AbIcons (not Google Material path data), except the glyphs credited in NOTICE.md.
+ * Geometry is original AbIcons (not Google Material path data).
  * Default outlined weight: 200 (stroke 1.25).
  */
 
