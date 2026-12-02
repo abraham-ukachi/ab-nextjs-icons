@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
-  <path transform="matrix(0.025 0 0 0.025 0 24)" d="M803-124 479-449q-67 1-128.5 28T247-349l-21-21q42-43 99.5-73.5T449-480L278-650q-48 17-103 53.5T78-519l-20-21q44-44 96-80.5t98-55.5l-96-96 16-16 648 648-17 16Zm-356-41.5Q433-179 433-199q0-19 14-33t33-14q19 0 33 14t14 33q0 20-14 33.5T480-152q-19 0-33-13.5ZM720-358q-13-12-23-20t-26-16l-55-56q23 6 54.5 26t63.5 52l-14 14Zm162-161q-80-79-182.5-124.5T480-689q-26 0-51.5 2.5T386-680l-28-27q21-6 51-9.5t71-3.5q125 0 233 48t191 132l-22 21Z" fill="currentColor"/>
+  <path d="M9.92 16.01 A3.25 3.25 0 0 1 11.93 15.25" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M6.77 13.3 A7.375 7.375 0 0 1 8.5 12.01" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M12.23 11.13 A7.375 7.375 0 0 1 16.67 12.79" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M4.03 10.74 A11.125 11.125 0 0 1 5.67 9.35" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M8.78 7.85 A11.125 11.125 0 0 1 19.07 9.91" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M3.2 4.8 L19.5 20.2" stroke="currentColor" stroke-width="1.0" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="12" cy="18.5" r="1.2" fill="currentColor"/>
 </svg>
