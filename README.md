@@ -71,7 +71,7 @@ The package has an `exports` map, so only these subpaths can be imported (anythi
 
 | Import | What it is |
 |:-------|:-----------|
-| `ab-nextjs-icons` | `dist/` (ESM + CJS + types) |
+| `ab-nextjs-icons` | `dist/` (ESM + CJS + types). Empty module as of 0.3.0: no runtime exports. The version lives in `package.json`. |
 | `ab-nextjs-icons/ab-icons` | AbIcons helpers: `getAbIconSvg`, `abIconNames`, `abIconSvg`, … |
 | `ab-nextjs-icons/ab-icons/icons/<name>` | one icon module (`{ outlined, filled? }`), e.g. `…/icons/wifi_off` |
 | `ab-nextjs-icons/ab-icons/names.json` | the icon name lists and metadata |
