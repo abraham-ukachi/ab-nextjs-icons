@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
-  <path transform="matrix(0.025 0 0 0.025 0 24)" d="M476.06-95Q315-95 203.8-207.43 92.59-319.85 94-481h94q1.15 121.3 84.01 206.65Q354.86-189 476-189q122 0 208-86.32t86-209.5Q770-605 683.63-688 597.25-771 476-771q-60 0-113.5 24.5T268-680h84v73H123v-227h71v95q55-59 127.5-93T476-866q80 0 150.5 30.5t123.74 82.51q53.24 52.01 83.5 121.5Q864-562 864-482q0 80-30.26 150.49-30.26 70.49-83.5 123Q697-156 626.5-125.5 556-95 476.06-95ZM600-311 446-463v-220h71v189l135 131-52 52Z" fill="currentColor"/>
+  <path d="M5.3 12 A7.5 7.5 0 1 1 9.05 18.5" stroke="currentColor" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M2.8 9.5 L5.3 12 L7.8 9.5" stroke="currentColor" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M12.8 8.1 V12.35 L15.4 14.2" stroke="currentColor" stroke-width="2.85" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>

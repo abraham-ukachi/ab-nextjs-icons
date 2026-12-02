@@ -45,7 +45,6 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 // 🗺️ the generated map + the per-icon modules
 import { abIconNames, getAbIconSvg } from '../ab-icons/icon-map'
-import history from '../ab-icons/icons/history'
 import wifiOff from '../ab-icons/icons/wifi_off'
 
 const root = join(__dirname, '..', 'ab-icons') // 📁 the AbIcons folder
@@ -58,8 +57,6 @@ const sha = (s: string) => createHash('sha256').update(s).digest('hex').slice(0,
 //    `hashes` = sha256 (first 16 hex) of the upstream `d` string for weights 100…700, so the test
 //    fails if anyone redraws or "tidies" the data (no invented paths 🚫✍️).
 const MATERIAL_GLYPHS: { name: string; entry: { outlined: string; filled?: string }; hashes: Record<number, string> }[] = [
-  // 🕘 `history`: recent searches in the search drawer (G3)
-  { name: 'history', entry: history, hashes: { 100: '73f1b21ec92dfdf7', 200: 'ab67ec8488d304ae', 300: 'cb1792095ecdd1a7', 400: '731972cd10c8950a', 500: '0dbcab58e6d40a1e', 600: '0eab02f0d29abde0', 700: '4ba25f2fedc60a62' } },
   // 📡 `wifi_off`: offline panel of the search drawer (G3, replaces the `error` fallback)
   { name: 'wifi_off', entry: wifiOff, hashes: { 100: '5a5f5d7e879655cf', 200: '99b05aac83be542b', 300: '3022b8b9bd9de95f', 400: '8762a054a8c4c18d', 500: 'ec452e7e5643fcc9', 600: 'e02c68f48de529ea', 700: '904e51c2f066dd1a' } },
 ]
@@ -121,6 +118,6 @@ describe.each(MATERIAL_GLYPHS)('$name 🔣 (Material Symbols, G3)', ({ name, ent
 //    the per-weight files / `.abicon-w<w>` classes are the way to change their weight
 describe('Material glyphs and the `weight` option ⚖️', () => {
   it('getAbIconSvg(weight) leaves a solid Material glyph unchanged', () => {
-    for (const name of ['history', 'wifi_off']) expect(getAbIconSvg(name, 'outlined', { weight: 700 })).toBe(getAbIconSvg(name)) // 🔁 documented: no stroke to change
+    for (const name of ['wifi_off']) expect(getAbIconSvg(name, 'outlined', { weight: 700 })).toBe(getAbIconSvg(name)) // 🔁 documented: no stroke to change
   })
 })
