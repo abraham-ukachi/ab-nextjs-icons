@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.1](https://github.com/abraham-ukachi/ab-nextjs-icons/compare/v0.3.0...v0.3.1) (2026-12-03)
+
+* 🎨 **`history`** and **`wifi_off`:** the Material Symbols copies from 0.3.0 are replaced with original stroke-style glyphs (outlined only, weights 100–700, default weight **200**)
+* ⚖️ `getAbIconSvg(name, { weight })` and the `--abicon-weight` / `.abicon-w<w>` CSS now change the stroke width on both icons (they no longer behave like solid `github`)
+* 🚫 Still no `filled/` variant; `variant="filled"` falls back to outlined
+* 📜 The Material Symbols (Apache-2.0) credit for these two is dropped from `ab-icons/NOTICE.md`. The `github` Octicons (MIT) credit stays
+* Totals unchanged: **275 outlined / 248 filled**
+
 ## [0.3.0](https://github.com/abraham-ukachi/ab-nextjs-icons/compare/v0.2.8...v0.3.0) (2026-12-02)
 
 * 🗺️ **`exports` map (G21):** the package now declares its entry points: `.` (dist: ESM, CJS, types), `./ab-icons`, `./ab-icons/names.json`, `./ab-icons/index.css`, `./ab-icons/weight.css`, `./ab-icons/icons/*`, `./logos/*`, and also every other shipped folder the apps already import (`./ab-icons/{outlined,filled,svg,weights}/*`, `./css/*`, `./logos`, `./pics`, `./launchers`, `./material-icons/*`, `./ant-design-icons/*`, `./package.json`). Every deep import used by the abElements packages still resolves
