@@ -5,6 +5,37 @@
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./ab-icons": "./ab-icons/index.ts",
+    "./ab-icons/names.json": "./ab-icons/names.json",
+    "./ab-icons/index.css": "./ab-icons/index.css",
+    "./ab-icons/weight.css": "./ab-icons/weight.css",
+    "./ab-icons/icons/*": "./ab-icons/icons/*.ts",
+    "./ab-icons/outlined/*": "./ab-icons/outlined/*",
+    "./ab-icons/filled/*": "./ab-icons/filled/*",
+    "./ab-icons/svg/*": "./ab-icons/svg/*",
+    "./ab-icons/weights/*": "./ab-icons/weights/*",
+    "./css/*": "./css/*",
+    "./logos": "./logos/index.ts",
+    "./logos/*": "./logos/*",
+    "./pics": "./pics/index.ts",
+    "./pics/*": "./pics/*",
+    "./launchers": "./launchers/index.ts",
+    "./launchers/*": "./launchers/*",
+    "./material-icons/*": "./material-icons/*",
+    "./ant-design-icons/*": "./ant-design-icons/*",
+    "./package.json": "./package.json"
+  },
   "homepage": "https://github.com/abraham-ukachi/ab-nextjs-icons",
   "repository": {
     "type": "git",
