@@ -4,7 +4,7 @@ Material **snake_case** icon names with **original AbIcons geometry** (not Googl
 
 | Variant | Count | Path |
 |--------|------:|------|
-| Outlined | 274 | `svg/outlined/*.svg` / `outlined/*.svg` (default weight **200**, stroke 1.25) |
+| Outlined | 275 | `svg/outlined/*.svg` / `outlined/*.svg` (default weight **200**, stroke 1.25) |
 | Filled | 248 | `svg/filled/*.svg` / `filled/*.svg` |
 | Weights | 7 (100–700) | `weights/<w>/*.svg` (outlined only) |
 

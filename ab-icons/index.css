@@ -20557,6 +20557,77 @@
   mask-image: url("/ab-icons/weights/700/wifi.svg");
 }
 
+.abicon-wifi_off {
+  -webkit-mask-image: url("/ab-icons/outlined/wifi_off.svg");
+  mask-image: url("/ab-icons/outlined/wifi_off.svg");
+}
+
+.abicon-w100.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/100/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/100/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 100"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:100"] {
+  -webkit-mask-image: url("/ab-icons/weights/100/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/100/wifi_off.svg");
+}
+
+.abicon-w300.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/300/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/300/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 300"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:300"] {
+  -webkit-mask-image: url("/ab-icons/weights/300/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/300/wifi_off.svg");
+}
+
+.abicon-w400.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/400/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/400/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 400"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:400"] {
+  -webkit-mask-image: url("/ab-icons/weights/400/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/400/wifi_off.svg");
+}
+
+.abicon-w500.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/500/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/500/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 500"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:500"] {
+  -webkit-mask-image: url("/ab-icons/weights/500/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/500/wifi_off.svg");
+}
+
+.abicon-w600.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/600/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/600/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 600"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:600"] {
+  -webkit-mask-image: url("/ab-icons/weights/600/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/600/wifi_off.svg");
+}
+
+.abicon-w700.abicon-wifi_off:not(.abicon-filled) {
+  -webkit-mask-image: url("/ab-icons/weights/700/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/700/wifi_off.svg");
+}
+
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght: 700"],
+.abicon-wifi_off:not(.abicon-filled)[style*="--abicon-wght:700"] {
+  -webkit-mask-image: url("/ab-icons/weights/700/wifi_off.svg");
+  mask-image: url("/ab-icons/weights/700/wifi_off.svg");
+}
+
 .abicon-work {
   -webkit-mask-image: url("/ab-icons/outlined/work.svg");
   mask-image: url("/ab-icons/outlined/work.svg");
