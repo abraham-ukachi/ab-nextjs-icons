@@ -194,7 +194,7 @@ def build(ab_icons: Path, *, css_url_mode: str = "absolute") -> dict:
 /*
  * ab-nextjs-icons — AbIcons (Material snake_case)
  *
- * Material-compatible names with original AbIcons geometry (not Google path data).
+ * Material-compatible names with original AbIcons geometry (not Google path data), except the glyphs credited in NOTICE.md.
  * Size via --abicon-size (default 1em). Color via currentColor / CSS color.
  * Weight (outlined mask API): --abicon-wght (100–700) or .abicon-w100 … .abicon-w700.
  * Default weight is {DEFAULT_WEIGHT} (stroke {DEFAULT_STROKE}). Filled icons stay solid (weight N/A).
@@ -419,7 +419,7 @@ def build(ab_icons: Path, *, css_url_mode: str = "absolute") -> dict:
         "weightCssImport": "ab-nextjs-icons/ab-icons/weight.css",
         "classBase": "abicon",
         "classPattern": ".abicon.abicon-<name> (+ optional .abicon-filled, .abicon-w100…w700)",
-        "description": "AbIcons Material snake_case names (original AbIcons geometry)",
+        "description": "AbIcons Material snake_case names (original AbIcons geometry, plus the credited glyphs in NOTICE.md)",
         "packageDir": "ab-icons",
     }
     _emit(ab_icons / "names.json", json.dumps(names, indent=2) + "\n")
@@ -437,7 +437,7 @@ def build(ab_icons: Path, *, css_url_mode: str = "absolute") -> dict:
     lines.append("/**")
     lines.append(" * AbIcons — browser-safe static SVG map (Material snake_case names).")
     lines.append(" * Generated at package build/generate time; NO node:fs at runtime.")
-    lines.append(" * Geometry is original AbIcons (not Google Material path data).")
+    lines.append(" * Geometry is original AbIcons (not Google Material path data), except the glyphs credited in NOTICE.md.")
     lines.append(f" * Default outlined weight: {DEFAULT_WEIGHT} (stroke {DEFAULT_STROKE}).")
     lines.append(" */")
     lines.append("")
@@ -516,7 +516,7 @@ def build(ab_icons: Path, *, css_url_mode: str = "absolute") -> dict:
 
     readme = f"""# AbIcons (Material)
 
-Material **snake_case** icon names with **original AbIcons geometry** (not Google Material path data).
+Material **snake_case** icon names with **original AbIcons geometry** (not Google Material path data), except the glyphs credited in [`NOTICE.md`](./NOTICE.md).
 
 | Variant | Count | Path |
 |--------|------:|------|

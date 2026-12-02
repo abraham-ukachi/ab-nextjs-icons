@@ -51,7 +51,7 @@ describe("readme-icons gallery", () => {
       encoding: "utf8",
     });
     expect(result.status, result.stderr || result.stdout).toBe(0);
-    expect(result.stdout).toMatch(/273 outlined/);
+    expect(result.stdout).toMatch(/274 outlined/);
     expect(result.stdout).toMatch(/248 filled/);
   });
 
@@ -73,9 +73,9 @@ describe("readme-icons gallery", () => {
       join(root, "docs", "readme-icon-previews", "dark", "filled"),
     ).filter((f) => f.endsWith(".svg"));
 
-    expect(outlined).toHaveLength(273);
+    expect(outlined).toHaveLength(274);
     expect(filled).toHaveLength(248);
-    expect(darkOut).toHaveLength(273);
+    expect(darkOut).toHaveLength(274);
     expect(darkFill).toHaveLength(248);
     expect(existsSync(join(root, "README.md"))).toBe(true);
     const readme = readFileSync(join(root, "README.md"), "utf8");
