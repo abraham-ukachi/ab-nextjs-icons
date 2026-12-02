@@ -29,7 +29,7 @@
 
 # `ab-nextjs-icons`
 
-> Current release: [![npm version](https://img.shields.io/npm/v/ab-nextjs-icons?label=ab-nextjs-icons)](https://www.npmjs.com/package/ab-nextjs-icons) — AbIcons totals **273** outlined / **248** filled; default outlined weight **200** (stroke 1.25). See the [AbIcons gallery](#abicons-gallery) and [`ab-icons/README.md`](./ab-icons/README.md).
+> Current release: [![npm version](https://img.shields.io/npm/v/ab-nextjs-icons?label=ab-nextjs-icons)](https://www.npmjs.com/package/ab-nextjs-icons) — AbIcons totals **275** outlined / **248** filled; default outlined weight **200** (stroke 1.25). See the [AbIcons gallery](#abicons-gallery) and [`ab-icons/README.md`](./ab-icons/README.md).
 
 > IMPORTANT: This is a work in progress and subject to major changes until version 1.0.
 
@@ -65,6 +65,22 @@ import { AbElementsLogo } from "ab-nextjs-icons/logos"
  
 ```
 
+#### Entry points (`exports`, since 0.3.0)
+
+The package has an `exports` map, so only these subpaths can be imported (anything else, such as `ab-nextjs-icons/src/…`, throws `ERR_PACKAGE_PATH_NOT_EXPORTED`):
+
+| Import | What it is |
+|:-------|:-----------|
+| `ab-nextjs-icons` | `dist/` (ESM + CJS + types). Empty module as of 0.3.0: no runtime exports. The version lives in `package.json`. |
+| `ab-nextjs-icons/ab-icons` | AbIcons helpers: `getAbIconSvg`, `abIconNames`, `abIconSvg`, … |
+| `ab-nextjs-icons/ab-icons/icons/<name>` | one icon module (`{ outlined, filled? }`), e.g. `…/icons/wifi_off` |
+| `ab-nextjs-icons/ab-icons/names.json` | the icon name lists and metadata |
+| `ab-nextjs-icons/ab-icons/index.css`, `…/weight.css` | the mask classes and the weight classes |
+| `ab-nextjs-icons/ab-icons/{outlined,filled,svg,weights}/…` | the raw SVG files, e.g. `…/weights/400/home.svg` |
+| `ab-nextjs-icons/css/*`, `…/material-icons/*`, `…/ant-design-icons/*` | the other icon sets' CSS and fonts |
+| `ab-nextjs-icons/logos`, `…/pics`, `…/launchers` (and `/*` files) | logos, pictures and launchers |
+| `ab-nextjs-icons/package.json` | the manifest |
+
 
 ## Icons
 
@@ -80,7 +96,7 @@ A list of all the supported **icons** and their current status:
 >
 > \* Ant Design Icons ships **full** filled + outlined catalogs from `@ant-design/icons-svg` (`ant-design-icons/outlined|filled`, `index.css` + `catalog.css`). TwoTone omitted.
 >
-> AbIcons (Material) uses Material snake_case names (`home`, `arrow_back`, …) with **original AbIcons geometry** (not Google Material path data). See [`ab-icons/README.md`](./ab-icons/README.md).
+> AbIcons (Material) uses Material snake_case names (`home`, `arrow_back`, …) with **original AbIcons geometry** (not Google Material path data), except the glyphs credited in [`ab-icons/NOTICE.md`](./ab-icons/NOTICE.md). See [`ab-icons/README.md`](./ab-icons/README.md).
 
 
 
@@ -88,7 +104,7 @@ A list of all the supported **icons** and their current status:
 ## AbIcons gallery
 
 <!-- AB_ICONS:START -->
-All **273** outlined AbIcons (alphabetical by name, grouped by first letter). The filled column shows a preview when `ab-icons/filled/<name>.svg` exists (**248** filled); otherwise **—**.
+All **275** outlined AbIcons (alphabetical by name, grouped by first letter). The filled column shows a preview when `ab-icons/filled/<name>.svg` exists (**248** filled); otherwise **—**.
 
 Previews are theme-aware: light mode uses the real package SVGs (`currentColor` → black); dark mode uses README-only copies under `docs/readme-icon-previews/dark/` (not published — outside `files`) with `currentColor` → `#e6edf3`, via GitHub’s `#gh-light-mode-only` / `#gh-dark-mode-only` URL fragments.
 
@@ -197,8 +213,9 @@ Regenerate with `pnpm readme:icons` (or `node scripts/readme-icons.mjs`). CI/loc
 |:---------|:------:|:---------|:------:|
 | <img src="ab-icons/outlined/handshake.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/handshake.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `handshake` | <img src="ab-icons/filled/handshake.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/handshake.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/hard_drive.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/hard_drive.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `hard_drive` | <img src="ab-icons/filled/hard_drive.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/hard_drive.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
 | <img src="ab-icons/outlined/headphones.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/headphones.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `headphones` | <img src="ab-icons/filled/headphones.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/headphones.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/help.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/help.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `help` | <img src="ab-icons/filled/help.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/help.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
-| <img src="ab-icons/outlined/hexagon.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/hexagon.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `hexagon` | <img src="ab-icons/filled/hexagon.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/hexagon.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/home.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/home.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `home` | <img src="ab-icons/filled/home.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/home.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
-| <img src="ab-icons/outlined/hourglass.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/hourglass.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `hourglass` | <img src="ab-icons/filled/hourglass.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/hourglass.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/house.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/house.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `house` | <img src="ab-icons/filled/house.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/house.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
+| <img src="ab-icons/outlined/hexagon.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/hexagon.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `hexagon` | <img src="ab-icons/filled/hexagon.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/hexagon.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/history.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/history.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `history` | — |
+| <img src="ab-icons/outlined/home.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/home.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `home` | <img src="ab-icons/filled/home.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/home.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/hourglass.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/hourglass.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `hourglass` | <img src="ab-icons/filled/hourglass.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/hourglass.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
+| <img src="ab-icons/outlined/house.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/house.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `house` | <img src="ab-icons/filled/house.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/house.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |  |  |
 
 ### I
 
@@ -350,7 +367,8 @@ Regenerate with `pnpm readme:icons` (or `node scripts/readme-icons.mjs`). CI/loc
 | <img src="ab-icons/outlined/wallet.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/wallet.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `wallet` | <img src="ab-icons/filled/wallet.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/wallet.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/warehouse.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/warehouse.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `warehouse` | <img src="ab-icons/filled/warehouse.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/warehouse.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
 | <img src="ab-icons/outlined/warning.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/warning.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `warning` | <img src="ab-icons/filled/warning.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/warning.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/watch.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/watch.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `watch` | <img src="ab-icons/filled/watch.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/watch.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
 | <img src="ab-icons/outlined/webhook.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/webhook.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `webhook` | <img src="ab-icons/filled/webhook.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/webhook.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/widgets.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/widgets.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `widgets` | <img src="ab-icons/filled/widgets.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/widgets.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
-| <img src="ab-icons/outlined/wifi.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/wifi.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `wifi` | <img src="ab-icons/filled/wifi.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/wifi.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/work.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/work.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `work` | <img src="ab-icons/filled/work.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/work.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |
+| <img src="ab-icons/outlined/wifi.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/wifi.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `wifi` | <img src="ab-icons/filled/wifi.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/wifi.svg#gh-dark-mode-only" width="24" height="24" alt="" /> | <img src="ab-icons/outlined/wifi_off.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/wifi_off.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `wifi_off` | — |
+| <img src="ab-icons/outlined/work.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/outlined/work.svg#gh-dark-mode-only" width="24" height="24" alt="" /> `work` | <img src="ab-icons/filled/work.svg#gh-light-mode-only" width="24" height="24" alt="" /><img src="docs/readme-icon-previews/dark/filled/work.svg#gh-dark-mode-only" width="24" height="24" alt="" /> |  |  |
 
 ### Z
 
