@@ -135,3 +135,19 @@ describe('exports map (G21) 🗺️', () => {
     }
   })
 })
+
+// 📖 the docs must tell people what the map allows
+describe('exports map docs 📖', () => {
+  const readme = readFileSync(join(root, 'README.md'), 'utf8') // 📖 root README
+  const abReadme = readFileSync(join(root, 'ab-icons', 'README.md'), 'utf8') // 📖 ab-icons/README.md (generated)
+  it('README lists every subpath family of the map', () => {
+    expect(readme).toContain('#### Entry points (`exports`, since 0.3.0)') // 🧭 the section
+    for (const sub of ['ab-nextjs-icons/ab-icons', 'ab-icons/icons/<name>', 'ab-icons/names.json', 'ab-icons/index.css', 'css/*', 'logos', 'package.json']) expect(readme, sub).toContain(sub) // 🗺️
+    expect(readme).toContain('ERR_PACKAGE_PATH_NOT_EXPORTED') // 🔒 what happens off the map
+  })
+  it('ab-icons/README.md explains why solid glyphs ignore the weight option', () => {
+    expect(abReadme).toContain('Solid glyphs') // ⚖️
+    for (const name of ['github', 'history', 'wifi_off']) expect(abReadme, name).toContain(name) // 🔣
+    expect(abReadme).toContain('weights/<w>/<name>.svg') // 🏋️ the way to change their weight
+  })
+})

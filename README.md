@@ -65,6 +65,22 @@ import { AbElementsLogo } from "ab-nextjs-icons/logos"
  
 ```
 
+#### Entry points (`exports`, since 0.3.0)
+
+The package has an `exports` map, so only these subpaths can be imported (anything else, such as `ab-nextjs-icons/src/…`, throws `ERR_PACKAGE_PATH_NOT_EXPORTED`):
+
+| Import | What it is |
+|:-------|:-----------|
+| `ab-nextjs-icons` | `dist/` (ESM + CJS + types) |
+| `ab-nextjs-icons/ab-icons` | AbIcons helpers: `getAbIconSvg`, `abIconNames`, `abIconSvg`, … |
+| `ab-nextjs-icons/ab-icons/icons/<name>` | one icon module (`{ outlined, filled? }`), e.g. `…/icons/wifi_off` |
+| `ab-nextjs-icons/ab-icons/names.json` | the icon name lists and metadata |
+| `ab-nextjs-icons/ab-icons/index.css`, `…/weight.css` | the mask classes and the weight classes |
+| `ab-nextjs-icons/ab-icons/{outlined,filled,svg,weights}/…` | the raw SVG files, e.g. `…/weights/400/home.svg` |
+| `ab-nextjs-icons/css/*`, `…/material-icons/*`, `…/ant-design-icons/*` | the other icon sets' CSS and fonts |
+| `ab-nextjs-icons/logos`, `…/pics`, `…/launchers` (and `/*` files) | logos, pictures and launchers |
+| `ab-nextjs-icons/package.json` | the manifest |
+
 
 ## Icons
 

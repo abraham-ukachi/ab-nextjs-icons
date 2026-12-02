@@ -32,6 +32,8 @@ getAbIconSvg("home", "outlined", { weight: 400 }); // stroke 1.85
 getAbIconSvg("home", "outlined", { weight: 700 }); // stroke 2.85
 ```
 
+> **Solid glyphs** (`github`, and the Material Symbols `history` / `wifi_off`, see [`NOTICE.md`](./NOTICE.md)) have no stroke, so the `weight` option of `getAbIconSvg` leaves them as they are. Their weight comes from the pre-rendered files: `weights/<w>/<name>.svg` or the `.abicon-w<w>` mask classes. For `history` and `wifi_off` each file is Google's own drawing for that weight, and the default (200) art is `outlined/<name>.svg`.
+
 ## Consume
 
 ### 1. Inline SVG strings
