@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.0](https://github.com/abraham-ukachi/ab-nextjs-icons/compare/v0.2.8...v0.3.0) (2026-12-02)
+
+* 🗺️ **`exports` map (G21):** the package now declares its entry points: `.` (dist: ESM, CJS, types), `./ab-icons`, `./ab-icons/names.json`, `./ab-icons/index.css`, `./ab-icons/weight.css`, `./ab-icons/icons/*`, `./logos/*`, and also every other shipped folder the apps already import (`./ab-icons/{outlined,filled,svg,weights}/*`, `./css/*`, `./logos`, `./pics`, `./launchers`, `./material-icons/*`, `./ant-design-icons/*`, `./package.json`). Every deep import used by the abElements packages still resolves
+* ⚠️ **Breaking:** a subpath that is not in the map (`ab-nextjs-icons/src/…`, `…/scripts/…`, `…/ab-icons/icon-map`, `…/ab-icons/scope-ids`) now throws `ERR_PACKAGE_PATH_NOT_EXPORTED`. Import `ab-nextjs-icons/ab-icons` instead (it re-exports the map helpers and `scopeAbIconSvgIds`)
+* ⚠️ **Breaking:** the package root (`ab-nextjs-icons` / `dist/`) no longer exports the stale `version` (`'0.1.2'`) constant or the `hello()` stub. Read the version from `package.json`
+* ✨ **`history`** (outlined, weights 100–700): recent searches in the components search drawer (G3). Material Symbols glyph, path data unchanged
+* ✨ **`wifi_off`** (outlined, weights 100–700): the offline panel of the search drawer (G3), which used to fall back to `error`. Material Symbols glyph, path data unchanged
+* 📜 Both glyphs come from `@material-symbols/svg-100…700` 0.49.0 (Apache-2.0) and are credited in `ab-icons/NOTICE.md`. Default weight stays **200**: `outlined/` is the weight-200 art, and each weight has its own Google drawing in `weights/<w>/`. They are solid shapes with no separate fill, so there is no `filled/` copy and the `weight` option of `getAbIconSvg` leaves them as they are (like `github`). Use `weights/<w>/` or `.abicon-w<w>`
+* Totals: **275 outlined / 248 filled**; per-icon modules, metadata, README gallery and dark previews regenerated
+
 ## [0.2.8](https://github.com/abraham-ukachi/ab-nextjs-icons/compare/v0.2.7...v0.2.8) (2026-11-12)
 
 * Normalize the changelog format and backfill missing entries.
