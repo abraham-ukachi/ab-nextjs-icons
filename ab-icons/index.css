@@ -39,7 +39,7 @@
 /*
  * ab-nextjs-icons — AbIcons (Material snake_case)
  *
- * Material-compatible names with original AbIcons geometry (not Google path data), except the glyphs credited in NOTICE.md.
+ * Material-compatible names with original AbIcons geometry (not Google path data).
  * Size via --abicon-size (default 1em). Color via currentColor / CSS color.
  * Weight (outlined mask API): --abicon-wght (100–700) or .abicon-w100 … .abicon-w700.
  * Default weight is 200 (stroke 1.25). Filled icons stay solid (weight N/A).
